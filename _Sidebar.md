@@ -3,5 +3,6 @@
 - [[API : Server Management|Server Management]]
 - [[API : Mock Expectations|Mock Expectations]]
 - [[API : Service Snapshots|Service Snapshots]]
+- [[Service Snapshot CLI|Service Snapshot CLI]]
 - [[Configuration|Configuration]]
 - [[Contributing|Contributing]]
