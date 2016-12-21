@@ -1,10 +1,7 @@
-[[Home|Home]]
-#### API
-- [[Mock Services|Mock Services]]
-- [[Server Management|Server Management]]
-- [[Mock Expectations|Mock Expectations]]
-- [[Service Snapshots|Service Snapshots]]
-
-[[Configuration|Configuration]]
-
-[[Contributing|Contributing]]
+- [[Home|Home]]
+- [[Mock Services API|Mock Services]]
+- [[Server Management API|Server Management]]
+- [[Mock Expectations API|Mock Expectations]]
+- [[Service Snapshots API|Service Snapshots]]
+- [[Configuration|Configuration]]
+- [[Contributing|Contributing]]
