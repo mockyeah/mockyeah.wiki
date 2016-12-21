@@ -54,6 +54,7 @@ services. Here are the steps to creating ad hoc snapshots:
 
 1. Create a snapshot directory (e.g. `./mockyeah/snapshot-example`)
 2. Add one or more JSON files containing, at minimum, the following properties:
+
   ```json
     {
       "method": "GET",
@@ -64,6 +65,7 @@ services. Here are the steps to creating ad hoc snapshots:
     }
   ```
 3. Play your ad hoc snapshots.
+
   ```js
     require('mockyeah').play('snapshot-example');
   ```
