@@ -1,7 +1,17 @@
-__"An invaluable service mocking platform built on Express."__
+1. [What is mockyeah?](#what-is-mockyeah)
+1. [What is mockyeah's purpose?](#what-is-mockyeahs-purpose)
+1. [What problem does mockyeah solve?](#what-problem-does-mockyeah-solve)
 
-Testing is difficult when you don't have control of your data. This project puts you in complete control, enabling you to implement __real mock web services__ with ease. Real mock services means you have control of response payloads, HTTP Status Codes, response latency, and more.
+## What is mockyeah?
+A web service mocking utility that helps decouple HTTP integrations throughout development and testing.
 
-Have a requirement to implement specific behavior when a service is slow to respond or a server returns an unexpected status code? No problem! This platform makes developing for such requirements easy.
+## What problem does mockyeah solve?
+Developing service integrations can be a painful process. APIs designs are often influx, incomplete, unstable, or completely unavailable. mockyeah solves this problem by enabling you to easily create mock services to integrate and test with during development. 
 
-Feel free to explore this wiki to learn how mockyeah can free you from integration dependencies during development and testing. 
+## What is mockyeah's purpose?
+* To eliminate service side effects
+* To provide dependable integrations
+* To isolate application behavior
+* To increase developer productivity
+* To increase integration testing performance by eliminating network latency
+
