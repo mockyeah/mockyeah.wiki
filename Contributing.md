@@ -1,4 +1,4 @@
-## Installing project and dependencies:
+__Installing project and dependencies:__
 
 ```shell
 # download project
