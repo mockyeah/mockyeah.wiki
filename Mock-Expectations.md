@@ -26,7 +26,7 @@ describe('This test', () => {
 
 ```
 
-`.expect()` - Returns an expectation object for a given mock service when chained to a [[Mock Service API|Mock Service API]] method call.
+`.expect()` - Returns an expectation object for a given mock service when chained to a [[Mock Services API|Mock Services]] method call.
 
 `.atLeast(Number)` - Adds expectation that a service must be called at least a specified number of times.
 
