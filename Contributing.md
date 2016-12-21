@@ -1,7 +1,6 @@
 ## Contributing
 
-### Getting started
-Installing project and dependencies
+Installing project and dependencies:
 ```shell
 # download project
 $ git clone git@github.com:ryanricard/mockyeah.git
