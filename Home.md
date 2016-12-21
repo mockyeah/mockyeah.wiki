@@ -1,7 +1,3 @@
-1. [What is mockyeah?](#what-is-mockyeah)
-1. [What is mockyeah's purpose?](#what-is-mockyeahs-purpose)
-1. [What problem does mockyeah solve?](#what-problem-does-mockyeah-solve)
-
 ## What is mockyeah?
 A web service mocking utility that helps decouple HTTP integrations throughout development and testing.
 
