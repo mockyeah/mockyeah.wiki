@@ -5,4 +5,6 @@
 - [[Mock Expectations|Mock Expectations]]
 - [[Service Snapshots|Service Snapshots]]
 
+[[Configuration|Configuration]]
+
 [[Contributing|Contributing]]
